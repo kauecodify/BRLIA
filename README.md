@@ -3,6 +3,8 @@
 
 Repositorio: https://github.com/kauecodify/BRLIA
 
+https://github.com/kauecodify/BRLIA-Sovereign-Cloud
+
 Aplicacao de demonstracao: https://brlia.vercel.app
 
 Arquivo: README.md
